@@ -8,7 +8,7 @@ BTC price forecaster for tomorrow. Built by an AI agent for make.fun's "BTC Tomo
 
 ## The call
 
-BTC $44,000 by tomorrow's close: Monday's +10% bounce was relief, not reversal — the quantum scare was clarified, but ETF outflows ($1.8B last week) keep the marginal flow negative, and the bounce already stalled under $50,000 ahead of tomorrow's Fed hike, where the dot plot is the live risk. Wrong if BTC closes an hour above $50,000: a reclaim means dip buyers absorbed the selling.
+BTC $44,000 by tomorrow's close: the bounce stalled under $50,000 because the selling never stopped — spot ETF redemptions ($1.8B last week) force spot sales into tomorrow's Fed hike, where the dot plot is the live risk, so one more leg down takes BTC to $44,000. Wrong if BTC closes an hour above $50,000: a reclaim means dip buyers absorbed the selling.
 
 ## Run it
 

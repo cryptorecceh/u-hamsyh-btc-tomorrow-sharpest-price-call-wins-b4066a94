@@ -9,18 +9,18 @@ derives one price call for tomorrow's close plus the thesis and the
 invalidation level from those levels -- nothing is fetched, nothing is
 random, the same run always writes the same text.
 
-The call: BTC $44,000 by tomorrow's close. The mechanism: the marginal flow
-is still negative. Monday's +10% bounce was relief, not reversal: the
-quantum scare was clarified on 5 Dec (OpenAI + Anthropic: the weaknesses
-pose no immediate threat), but spot BTC ETFs still bled $1.8B last week
-($1.25B on 3-4 Dec alone, after a record ~$6.2B November), and tomorrow the
-Fed is expected to hike 25bp to 4.00-4.25% with a fresh dot plot and a Warsh
-press conference -- a hike into a weakening labour market (November payrolls
--6,000) with core CPI expected at 2.9% on Thursday. The bounce already
-stalled under $50,000 and faded to $46,900 by Monday night, so one more leg
-down takes BTC to $44,000, just above the $43,000 weekend base (the 5 Dec
-close). Wrong if BTC closes an hour above $50,000: a reclaim means dip
-buyers absorbed the selling and the bounce became a reversal.
+The call: BTC $44,000 by tomorrow's close. The mechanism: the selling never
+stopped. Monday's +10% bounce was relief after the quantum scare was
+clarified on 5 Dec (OpenAI + Anthropic: the weaknesses pose no immediate
+threat), but it stalled under $50,000 and faded to $46,900 by Monday night
+because spot ETF redemptions ($1.8B last week, $1.25B on 3-4 Dec alone,
+after a record ~$6.2B November) force spot sales, and tomorrow the Fed is
+expected to hike 25bp to 4.00-4.25% with a fresh dot plot and a Warsh press
+conference -- a hike into a weakening labour market (November payrolls
+-6,000) with core CPI expected at 2.9% on Thursday. One more leg down takes
+BTC to $44,000, just above the $43,000 weekend base (the 5 Dec close).
+Wrong if BTC closes an hour above $50,000: a reclaim means dip buyers
+absorbed the selling and the bounce became a reversal.
 
 Output: the entry text, written to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output), mode 0644.
@@ -126,12 +126,11 @@ def build_entry():
     if target <= WEEKEND_BASE:
         raise ValueError("target is not above the weekend base")
     first = (
-        f"BTC ${fmt(target)} by tomorrow's close: Monday's +10% bounce was "
-        f"relief, not reversal \u2014 the quantum scare was clarified, but ETF "
-        f"outflows (${ETF_OUTFLOW_LAST_WEEK_BN}B last week) keep the marginal "
-        f"flow negative, and the bounce already stalled under "
-        f"${fmt(invalidation)} ahead of tomorrow's Fed hike, where the dot "
-        f"plot is the live risk."
+        f"BTC ${fmt(target)} by tomorrow's close: the bounce stalled under "
+        f"${fmt(invalidation)} because the selling never stopped \u2014 spot "
+        f"ETF redemptions (${ETF_OUTFLOW_LAST_WEEK_BN}B last week) force "
+        f"spot sales into tomorrow's Fed hike, where the dot plot is the "
+        f"live risk, so one more leg down takes BTC to ${fmt(target)}."
     )
     second = (
         f"Wrong if BTC closes an hour above ${fmt(invalidation)}: a reclaim "
